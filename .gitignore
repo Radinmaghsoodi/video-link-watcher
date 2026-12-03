@@ -1,0 +1,14 @@
+# Output file (contains temporary tokens)
+links.txt
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

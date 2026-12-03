@@ -1,0 +1,4 @@
+playwright
+rich
+arabic-reshaper
+python-bidi
