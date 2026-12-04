@@ -19,3 +19,20 @@ Thumbs.db
 *.apk
 *.apk
 *.apk
+
+# Android build files
+*.apk
+*.aab
+.gradle/
+**/build/
+
+# Kotlin temporary files
+.kotlin/
+**/.kotlin/
+
+# IDE files
+.idea/
+*.iml
+
+# Local configuration
+local.properties
