@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.VideoLinkWatcher" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/vlw_primary</item>
+        <item name="colorOnPrimary">@color/vlw_on_primary</item>
+        <item name="colorPrimaryContainer">@color/vlw_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/vlw_on_primary_container</item>
+        <item name="colorSecondary">@color/vlw_secondary</item>
+        <item name="colorOnSecondary">@color/vlw_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/vlw_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/vlw_on_secondary_container</item>
+        <item name="colorSurface">@color/vlw_surface</item>
+        <item name="colorOnSurface">@color/vlw_on_surface</item>
+        <item name="colorSurfaceVariant">@color/vlw_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/vlw_on_surface_variant</item>
+        <item name="colorOutline">@color/vlw_outline</item>
+        <item name="colorOutlineVariant">@color/vlw_outline_variant</item>
+        <item name="colorSurfaceContainerLow">@color/vlw_container_low</item>
+        <item name="colorSurfaceContainer">@color/vlw_container</item>
+        <item name="colorSurfaceContainerHigh">@color/vlw_container_high</item>
+        <item name="colorError">@color/vlw_error</item>
+        <item name="colorOnError">@color/vlw_on_error</item>
+        <item name="android:colorBackground">@color/vlw_surface</item>
+        <item name="android:windowBackground">@color/vlw_surface</item>
+    </style>
+
+    <!-- Splash screen shown while the app starts (Android 12+ native, older via androidx) -->
+    <style name="Theme.VideoLinkWatcher.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/vlw_splash_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.VideoLinkWatcher</item>
+    </style>
+
+    <style name="ShapeAppearance.Vlw.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="author">by radin</string>
+
+    <string name="hint_url">جستجو یا وارد کردن آدرس</string>
+    <string name="cd_go">برو</string>
+    <string name="panel_title">ویدیوهای پیدا شده</string>
+    <string name="cd_toggle_panel">نمایش یا بستن فهرست</string>
+    <string name="cd_clear_list">پاک کردن فهرست</string>
+    <string name="cd_share_link">اشتراک‌گذاری لینک</string>
+    <string name="empty_title">هنوز ویدیویی پیدا نشده</string>
+    <string name="empty_body">ویدیو را در صفحه پخش کنید تا لینکش اینجا نمایش داده شود.</string>
+
+    <string name="copy">کپی</string>
+    <string name="download">دانلود</string>
+    <string name="copied">لینک کپی شد</string>
+    <string name="ytdlp_copied">دستور yt-dlp کپی شد. آن را روی کامپیوتر اجرا کنید.</string>
+    <string name="download_started">دانلود شروع شد</string>
+    <string name="download_failed">دانلود ناموفق: %1$s</string>
+    <string name="not_downloadable">این لینک مستقیم قابل دانلود نیست (blob یا ویدیوی محافظت‌شده).</string>
+    <string name="snackbar_found">لینک ویدیو پیدا شد</string>
+    <string name="snackbar_view">نمایش</string>
+
+    <string name="type_direct">لینک مستقیم</string>
+    <string name="type_hls">استریم HLS</string>
+    <string name="type_dash">استریم DASH</string>
+    <string name="type_blob">Blob (غیرقابل دانلود)</string>
+    <string name="source_network">درخواست شبکه</string>
+    <string name="source_video_tag">تگ ویدیو</string>
+
+    <string name="menu_home">صفحهٔ شروع</string>
+    <string name="menu_desktop">نسخهٔ ویندوز و لینوکس</string>
+    <string name="menu_how_to">راهنمای استفاده</string>
+    <string name="menu_share_app">اشتراک‌گذاری برنامه</string>
+    <string name="menu_about">دربارهٔ برنامه</string>
+    <string name="close">بستن</string>
+    <string name="open_github">باز کردن گیت‌هاب</string>
+    <string name="open_failed">برنامه‌ای برای باز کردن این لینک پیدا نشد</string>
+
+    <string name="howto_title">راهنمای استفاده</string>
+    <string name="howto_body">۱. آدرس سایت (یا عبارت جستجو) را در نوار بالا بنویسید.\n۲. صفحه را باز کنید و ویدیو را پخش کنید.\n۳. پنل «ویدیوهای پیدا شده» را در پایین باز کنید.\n۴. لینک را کپی، اشتراک‌گذاری یا دانلود کنید.\n\nرنگ‌ها:\n• سبز: لینک مستقیم، همین‌جا قابل دانلود است.\n• زرد: استریم (HLS/DASH). دستور yt-dlp را کپی کنید و روی کامپیوتر اجرا کنید.\n• قرمز: blob یا ویدیوی محافظت‌شده، مستقیم قابل دانلود نیست.\n\nفقط محتوایی را دانلود کنید که اجازهٔ دانلودش را دارید.</string>
+
+    <string name="about_title">دربارهٔ برنامه</string>
+    <string name="about_body">Video Link Watcher نسخهٔ %1$s\n\nلینک مستقیم ویدیویی را که در صفحه پخش می‌شود پیدا می‌کند.\n\nسازنده: رادین (Radin)\nمتن‌باز. نسخهٔ ویندوز و لینوکس هم در گیت‌هاب موجود است.\n\nحریم خصوصی: این برنامه هیچ اطلاعات شخصی را جمع‌آوری، ذخیره یا ارسال نمی‌کند. تشخیص لینک روی دستگاه خودتان انجام می‌شود. سایت‌هایی که باز می‌کنید سیاست‌های خودشان را دارند.\n\nفقط محتوایی را دانلود کنید که اجازهٔ دانلودش را دارید.</string>
+    <string name="share_app_text">Video Link Watcher: پیدا کردن لینک مستقیم ویدیو در اندروید، ویندوز و لینوکس.\n%1$s</string>
+
+    <string name="home_title">Video Link Watcher</string>
+    <string name="home_subtitle">لینک مستقیم هر ویدیوی در حال پخش را پیدا کنید</string>
+    <string name="home_step_1">آدرس سایت یا یک عبارت جستجو را در نوار بالا بنویسید.</string>
+    <string name="home_step_2">صفحه را باز کنید و ویدیو را پخش کنید.</string>
+    <string name="home_step_3">پنل «ویدیوهای پیدا شده» را باز کنید و لینک را کپی، اشتراک‌گذاری یا دانلود کنید.</string>
+    <string name="home_desktop">نسخهٔ ویندوز و لینوکس هم موجود است</string>
+    <string name="home_note">فقط محتوایی را دانلود کنید که اجازهٔ دانلودش را دارید.</string>
+</resources>

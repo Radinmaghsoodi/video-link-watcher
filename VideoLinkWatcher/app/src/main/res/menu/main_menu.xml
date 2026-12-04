@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_home"
+        android:title="@string/menu_home"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_desktop"
+        android:title="@string/menu_desktop"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_how_to"
+        android:title="@string/menu_how_to"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_share_app"
+        android:title="@string/menu_share_app"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+</menu>

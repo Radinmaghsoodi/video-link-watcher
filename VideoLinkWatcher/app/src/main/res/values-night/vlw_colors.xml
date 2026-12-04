@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vlw_primary">#A5B4FC</color>
+    <color name="vlw_on_primary">#1E1B4B</color>
+    <color name="vlw_primary_container">#312E81</color>
+    <color name="vlw_on_primary_container">#E0E7FF</color>
+    <color name="vlw_secondary">#5EEAD4</color>
+    <color name="vlw_on_secondary">#042F2E</color>
+    <color name="vlw_secondary_container">#115E59</color>
+    <color name="vlw_on_secondary_container">#CCFBF1</color>
+
+    <color name="vlw_surface">#0B1020</color>
+    <color name="vlw_on_surface">#E5E7EB</color>
+    <color name="vlw_surface_variant">#1E293B</color>
+    <color name="vlw_on_surface_variant">#94A3B8</color>
+    <color name="vlw_outline">#64748B</color>
+    <color name="vlw_outline_variant">#334155</color>
+    <color name="vlw_container_low">#0F172A</color>
+    <color name="vlw_container">#131B30</color>
+    <color name="vlw_container_high">#1A2440</color>
+
+    <color name="vlw_error">#FCA5A5</color>
+    <color name="vlw_on_error">#450A0A</color>
+
+    <color name="vlw_type_direct">#4ADE80</color>
+    <color name="vlw_type_stream">#FBBF24</color>
+    <color name="vlw_type_blob">#F87171</color>
+</resources>

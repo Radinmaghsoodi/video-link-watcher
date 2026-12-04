@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Video Link Watcher</string>
+    <string name="author">by Radin</string>
+    <string name="repo_url" translatable="false">https://github.com/Radinmaghsoodi/video-link-watcher</string>
+
+    <string name="hint_url">Search or enter address</string>
+    <string name="cd_go">Go</string>
+    <string name="panel_title">Found videos</string>
+    <string name="cd_toggle_panel">Show or hide the list</string>
+    <string name="cd_clear_list">Clear list</string>
+    <string name="cd_share_link">Share link</string>
+    <string name="empty_title">No videos yet</string>
+    <string name="empty_body">Play a video on the page and its link will appear here.</string>
+
+    <string name="copy">Copy</string>
+    <string name="download">Download</string>
+    <string name="ytdlp_copy" translatable="false">yt-dlp</string>
+    <string name="copied">Link copied</string>
+    <string name="ytdlp_copied">yt-dlp command copied. Run it on a computer.</string>
+    <string name="download_started">Download started</string>
+    <string name="download_failed">Download failed: %1$s</string>
+    <string name="not_downloadable">This link can’t be downloaded directly (blob or protected video).</string>
+    <string name="snackbar_found">Video link found</string>
+    <string name="snackbar_view">View</string>
+
+    <string name="type_direct">Direct link</string>
+    <string name="type_hls">HLS stream</string>
+    <string name="type_dash">DASH stream</string>
+    <string name="type_blob">Blob (not downloadable)</string>
+    <string name="source_network">Network request</string>
+    <string name="source_video_tag">&lt;video&gt; tag</string>
+
+    <string name="menu_home">Start page</string>
+    <string name="menu_desktop">Windows &amp; Linux version</string>
+    <string name="menu_how_to">How to use</string>
+    <string name="menu_share_app">Share app</string>
+    <string name="menu_about">About</string>
+    <string name="close">Close</string>
+    <string name="open_github">Open GitHub</string>
+    <string name="open_failed">No app found to open this link</string>
+
+    <string name="howto_title">How to use</string>
+    <string name="howto_body">1. Type a website address (or a search) in the bar at the top.\n2. Open the page and play the video.\n3. Open the “Found videos” panel at the bottom.\n4. Copy, share or download the link.\n\nColors:\n• Green: direct link, can be downloaded here.\n• Amber: stream (HLS/DASH). Copy the yt-dlp command and run it on a computer.\n• Red: blob or protected video, can’t be downloaded directly.\n\nOnly download content you have the right to download.</string>
+
+    <string name="about_title">About</string>
+    <string name="about_body">Video Link Watcher %1$s\n\nFinds the direct link of the video that is playing in the page.\n\nAuthor: Radin (رادین)\nOpen source. A Windows and Linux version is available on GitHub.\n\nPrivacy: this app does not collect, store or send any personal data. Link detection happens on your device. Websites you open have their own policies.\n\nOnly download content you have the right to download.</string>
+    <string name="share_app_text">Video Link Watcher: find direct video links on Android, Windows and Linux.\n%1$s</string>
+
+    <string name="home_title">Video Link Watcher</string>
+    <string name="home_subtitle">Find the direct link of any playing video</string>
+    <string name="home_step_1">Type a website address or a search in the bar above.</string>
+    <string name="home_step_2">Open the page and play the video.</string>
+    <string name="home_step_3">Open the “Found videos” panel to copy, share or download the link.</string>
+    <string name="home_desktop">Also available for Windows and Linux</string>
+    <string name="home_note">Only download content you have the right to download.</string>
+</resources>
